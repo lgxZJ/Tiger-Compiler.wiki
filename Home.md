@@ -3,7 +3,7 @@
 ## What is Tiger?
 Written by **Andrew W.Appel**, the author of [***Tiger Book***][tiger-book], the Tiger language is a small language with nested functions, records values with implicit pointers, array, integer and string variables, and a few simple structured control constructs.
 
-For more details, see the **Appendix** section of that book.
+For more details, see the **Tiger Language Reference Manual** page of this wiki.
 
 
 ## Intention
