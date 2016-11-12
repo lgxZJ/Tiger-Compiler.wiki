@@ -1,5 +1,15 @@
 # Lexical Analysis
 
+## What does lexical analysis do?
+Lexical analysis analyze whether a stream of characters(separated by a white-space) is a valid token. Let's take a snippet written in C for example:
+
+	const long var_long = 9;
+	char 09char = 'A';
+
+`const`, `long`, `9`, `'A'`, `;`, `09char` are all character streams separated by one or more white-space. But only the first fives are valid tokens, the last is not invalid, since identifiers(tokens) in C can only consist of alphanumeric characters or underscores and cannot start with digits.
+
+That is what this phase do, it analyzes contents in files written tiger language to see whether they are all valid tokens. For details about the definition of identifiers, see **Tiger Language Reference Manual** page of this wiki.
+
 ## Tools used
 Here, as described in tiger book, i used [***Lex***][lex-link] to do the lexical analyze work of this compiler.
 
