@@ -12,8 +12,8 @@ That is what this phase do, it analyzes contents in files written tiger language
 
 ## Interface
 
-*	`doLexical.h`
-*	`doLexical.c`
+*	`do.h`
+*	`do.c`
 
 Users can use interfaces provided in these files to do lexical analyzing.
 
@@ -43,6 +43,10 @@ Tiger language supports escape characters. To treat these "different" characters
 When analysis encountered an error, it needs to report it. Maybe printing error positions and text.
 
 ## Sources
+Lex files:
+
+*	`myTiger.lex`
+
 Error report and position tracking:
 
 *	`myReport.h`
@@ -52,10 +56,6 @@ String escape:
 
 *	`stringEscape.h`
 *	`stringEscape.c`
-
-Lex files:
-
-*	`myTiger.lex`
 
 Special files:
 
