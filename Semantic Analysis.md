@@ -135,6 +135,9 @@ There are three kind of left-values : *Variable*, *Record Field* and *Array Subs
 *	Syntax :
 	*	***id ()*** or ***id (exp [,exp])***
 
+*	Note :
+	*	**Function parameters are calculated in reverse order**.
+
 *	Semantics :
 	*	**id** is a function ID.
 	*	**exp**'s result type must match the types of the calling function in order.(If the formal parameter type is a record type, then **exp**'s result type can be **nil**)
