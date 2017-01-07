@@ -56,7 +56,7 @@ If any, yun can use following guide to do some tasks:
 *	To **retest**, type `make retest` in a terminal under the right directory.
 
 ## Project Status
- Done with first five steps, currently in **Translation to Intermediate Code**.
+ Done with first **nine** steps, currently in **Liveness Analysis**.
 
 
 [tiger-book]:	http://www.amazon.com/Modern-Compiler-Implementation-Basic-Techniques/dp/0521583896
