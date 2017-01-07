@@ -72,7 +72,7 @@ We will say that a variable *escapes* if:
 *	its address is taken
 *	it is accessed from a nested function
 
-**The scoped loop variable in For-Exp is treated as no-escape by default.**
+Variables that are marked as *escaped* must be kept in stack frames, and **the scoped loop variables in For expressions are treated as no-escaped by default.**
 
 ## Static Links
 In languages that allow nested function declarations(such as Pascal, ML, and Tiger), the inner functions may use variables declared in outer functions(or outer scopes).
