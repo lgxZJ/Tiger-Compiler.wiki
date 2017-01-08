@@ -6,4 +6,5 @@
 	*	[[Abstract Syntax|Abstract Syntax]]
 	*	[[Semantic Analysis|Semantic Analysis]]
 	*	[[Activation Records|Activation Records]]
+	*	[[Translation to Intermediate Code|Translation to Intermediate Code]]
 *	[[Tiger Language Reference Manual|Tiger Language Reference Manual]]
