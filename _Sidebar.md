@@ -7,4 +7,5 @@
 	*	[[Semantic Analysis|Semantic Analysis]]
 	*	[[Activation Records|Activation Records]]
 	*	[[Translation to Intermediate Code|Translation to Intermediate Code]]
+	*	[[Basic Blocks and Traces|Basic Blocks and Traces]]
 *	[[Tiger Language Reference Manual|Tiger Language Reference Manual]]
