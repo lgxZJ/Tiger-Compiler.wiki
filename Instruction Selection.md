@@ -34,9 +34,21 @@ This decision simplify *Basic Blocks and Traces* and *Instruction Selection* pha
 
 
 ## Sources
+Support for **Maximal Munch**:
+
 *	myMunch.h
 *	myMunch.cpp
 
+Support for **Abstract Assembly Instructions**:
+
+*	AAI/myAaiBase.h
+*	AAI/myAaiBase.cpp
+*	AAI/myComputable.h
+*	AAI/myComputable.cpp
+*	AAI/myControlable.h
+*	AAI/myControlable.cpp
+*	AAI/myMovable.h
+*	AAI/myMovable.cpp
 
 
 
