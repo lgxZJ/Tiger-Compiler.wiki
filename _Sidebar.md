@@ -9,4 +9,5 @@
 	*	[[Translation to Intermediate Code|Translation to Intermediate Code]]
 	*	[[Basic Blocks and Traces|Basic Blocks and Traces]]
 	*	[[Instruction Selection|Instruction Selection]]
+	*	[[Liveness Analysis|Liveness Analysis]]
 *	[[Tiger Language Reference Manual|Tiger Language Reference Manual]]
